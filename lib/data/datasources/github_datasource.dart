@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
-import '../model/github_user.dart';
-import '../model/repository.dart';
+import '../models/github_user.dart';
+import '../models/repository.dart';
 
 /// Service for fetching data from GitHub API
 class GitHubService {

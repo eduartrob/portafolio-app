@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../../model/skill.dart';
+import '../../data/models/skill.dart';
 import '../theme/app_theme.dart';
 
 /// Horizontal scrolling skills chips with staggered animation

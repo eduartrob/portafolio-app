@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import '../../viewmodel/portfolio_viewmodel.dart';
+import '../providers/portfolio_provider.dart';
 import '../theme/app_theme.dart';
-import 'typing_code_banner.dart';
-import 'profile_header.dart';
-import 'stats_cards.dart';
-import 'skills_chips.dart';
-import 'projects_grid.dart';
+import '../widgets/typing_code_banner.dart';
+import '../widgets/profile_header.dart';
+import '../widgets/stats_cards.dart';
+import '../widgets/skills_chips.dart';
+import '../widgets/projects_grid.dart';
 
 /// Main portfolio screen - single screen with all content
 class PortfolioScreen extends StatelessWidget {

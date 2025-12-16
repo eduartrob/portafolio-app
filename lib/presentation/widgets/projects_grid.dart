@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
-import '../../model/repository.dart';
+import '../../data/models/repository.dart';
 import '../theme/app_theme.dart';
 
 /// Grid of project cards with hover/tap animations

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../../model/github_user.dart';
+import '../../data/models/github_user.dart';
 import '../theme/app_theme.dart';
 
 /// Profile header section with avatar and user info

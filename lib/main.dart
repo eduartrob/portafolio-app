@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'viewmodel/portfolio_viewmodel.dart';
-import 'view/theme/app_theme.dart';
-import 'view/widgets/portfolio_screen.dart';
+import 'presentation/providers/portfolio_provider.dart';
+import 'presentation/theme/app_theme.dart';
+import 'presentation/pages/portfolio_screen.dart';
 
 void main() {
   runApp(const PortafolioApp());

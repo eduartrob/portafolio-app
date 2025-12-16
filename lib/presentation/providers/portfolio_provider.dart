@@ -1,8 +1,8 @@
 import 'package:flutter/foundation.dart';
-import '../model/github_user.dart';
-import '../model/repository.dart';
-import '../model/skill.dart';
-import 'github_service.dart';
+import '../../data/models/github_user.dart';
+import '../../data/models/repository.dart';
+import '../../data/models/skill.dart';
+import '../../data/datasources/github_datasource.dart';
 
 /// ViewModel for the portfolio screen using Provider
 class PortfolioViewModel extends ChangeNotifier {
